@@ -1,2 +1,2 @@
 [Member Snapshot Domains](../wiki/LinkedIn/Member Snapshot Domains.md)
-[Domains](wiki/Member-Snapshot-Domains)
+[Domains](../wiki/Member-Snapshot-Domains)
