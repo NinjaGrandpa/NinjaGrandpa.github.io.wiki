@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LinkedIn.md",
+                "file": "LinkedIn/Member Snapshot Domains.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "LinkedIn.md",
+                "file": "LinkedIn/Member Snapshot Domains.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "LinkedIn.md",
+                "file": "LinkedIn/Member Snapshot Domains.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "LinkedIn.md"
+                "file": "LinkedIn/Member Snapshot Domains.md"
               }
             }
           }
@@ -148,10 +148,11 @@
   },
   "active": "180898d11d4335fb",
   "lastOpenFiles": [
-    "wiki/LinkedIn/Member_Snapshot_Domains.md",
     "LinkedIn.md",
-    "wiki/LinkedIn/Member.md",
+    "LinkedIn/Member.md",
     "LinkedIn/Member Snapshot Domains.md",
+    "wiki/LinkedIn/Member_Snapshot_Domains.md",
+    "wiki/LinkedIn/Member.md",
     "wiki/LinkedIn/Member-Snapshot-Domains.md",
     "wiki/LinkedIn",
     "wiki/Member-Snapshot-Domains.md",
