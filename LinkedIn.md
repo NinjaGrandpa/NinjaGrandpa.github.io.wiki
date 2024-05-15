@@ -1,1 +1,1 @@
-[[Member Snapshot Domains](./LinkedIn/Member Snapshot Domains.md)]
+[Member Snapshot Domains](./LinkedIn/Member Snapshot Domains.md)
