@@ -1,2 +1,2 @@
-[Domains](../wiki/Member%20Snapshot%20Domains)
+[![Domains](../wiki/Member%20Snapshot%20Domains)]
 [[Home]]

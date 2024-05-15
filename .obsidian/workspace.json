@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "wiki/LinkedIn.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "wiki/LinkedIn.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "wiki/LinkedIn.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "wiki/LinkedIn.md"
               }
             }
           }
@@ -148,8 +148,8 @@
   },
   "active": "180898d11d4335fb",
   "lastOpenFiles": [
-    "wiki/LinkedIn.md",
     "wiki/Member Snapshot Domains.md",
+    "wiki/LinkedIn.md",
     "Home.md",
     "wiki/LinkedIn 1.md",
     "wiki",
