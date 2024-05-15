@@ -1,1 +1,1 @@
-![[Member Snapshot Domains]]
+[![[Member Snapshot Domains]]]
