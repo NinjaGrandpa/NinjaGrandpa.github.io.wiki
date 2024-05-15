@@ -1,2 +1,2 @@
-[![Home](../Home)]
+![[Member Snapshot Domains]]
 [[Home]]
