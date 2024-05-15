@@ -1,2 +1,1 @@
-![[Member Snapshot Domains]]
-[[Home]]
+![[Home](../wiki/Home)]
