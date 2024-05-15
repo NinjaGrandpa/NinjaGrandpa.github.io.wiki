@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LinkedIn/LinkedIn.md",
+                "file": "LinkedIn.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "LinkedIn/LinkedIn.md",
+                "file": "LinkedIn.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "LinkedIn/LinkedIn.md",
+                "file": "LinkedIn.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "LinkedIn/LinkedIn.md"
+                "file": "LinkedIn.md"
               }
             }
           }
@@ -146,10 +146,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "180898d11d4335fb",
+  "active": "77b9c3f37123fea0",
   "lastOpenFiles": [
     "Home.md",
-    "LinkedIn/LinkedIn.md",
+    "LinkedIn.md",
     "LinkedIn"
   ]
 }
